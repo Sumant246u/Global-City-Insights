@@ -1,0 +1,46 @@
+---
+pid: 23280
+cwd: "C:\\Users\\sahoo"
+command: "Set-Location \"C:\\Users\\sahoo\\.cursor\\projects\\C-Users-sahoo-AppData-Local-Temp-805cc52d-e5fc-4d5c-b847-b25fd44d7673\\server\"; npm install; Set-Location ..\\client; npm install; npm run build"
+started_at: 2026-05-09T04:32:10.829Z
+running_for_ms: 49818    
+---
+npm warn deprecated uuid@8.3.2: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
+
+added 103 packages, and audited 104 packages in 11s
+
+21 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+added 66 packages, and audited 67 packages in 31s
+
+7 packages are looking for funding
+  run `npm fund` for details
+
+2 moderate severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+> global-city-insights-client@1.0.0 build
+> vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 81 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.60 kB │ gzip:  0.39 kB
+dist/assets/index-OTE4PWDG.css    3.80 kB │ gzip:  1.38 kB
+dist/assets/index-P4bWqibz.js   311.94 kB │ gzip: 99.32 kB
+✓ built in 2.25s
+
+---
+exit_code: 0
+elapsed_ms: 53544
+ended_at: 2026-05-09T04:33:04.373Z
+---
